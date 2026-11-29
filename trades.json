@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-22T20:15:00+01:00",
+  "updated": "2026-11-29T20:15:00+01:00",
   "lessons": [
-    "Conviction has not earned its name: HIGH 1 of 2 hit, MEDIUM 0 of 6 (3 stopped), LOW 6 of 11. Keep every call LOW until a MEDIUM call wins (19 calls).",
-    "With the trend (at or near the 20-day extreme in the call's direction): 7 of 16 hit, last week 4 of 4, and 7 more on the right side by Friday; not at an extreme: 0 of 3, 2 stopped. Trade only at the 20-day extreme (19 calls).",
-    "Crosses: 4 of 11 hit, 2 stopped; dollar pairs: 1 of 5, 3 stopped, each stop in a Fed, payrolls or CPI week, and the one hit (USDCAD) in a week with none. Prefer crosses; at most one dollar pair, LOW, and none in a Fed, payrolls or CPI week (16 calls).",
+    "Location is the edge: within half a day's range of the 20-day extreme in the call's direction, 7 of 14 hit (2 stopped); half to one day's range away, 1 of 4 (2 stopped); further, 0 of 5 (2 stopped). Prefer calls at the extreme, and say so when one is not (23 calls).",
+    "Yen and franc calls: 1 of 8 hit (yen 0 of 4, franc 1 of 4 with 3 stopped). The haven bid fades as soon as stocks steady, as last week when VIX fell from 36 to 24 and both yen calls drifted the wrong way. No yen or franc call, and do not chase a panic after its biggest week (8 calls).",
+    "Dollar pairs: 1 of 6 hit, 3 stopped, each stop in a Fed, payrolls or CPI week; USDZAR in a PCE week drifted. Crosses: 5 of 14, 2 stopped. Prefer crosses; at most one dollar pair, LOW, and none in a Fed, payrolls or CPI week (20 calls).",
+    "Conviction has not earned its name: HIGH 1 of 2, MEDIUM 0 of 6 (3 stopped), LOW 7 of 15. Keep every call LOW until the record earns more (23 calls).",
+    "Stops under 1.5 days' range: 2 of 7 stopped, by one-day wicks; 1.5 or more: 4 of 16 stopped, and last week's AUDJPY stop at 1.75 days' range survived by two pips. Keep stops at least 1.7 days' range away and beyond the last two days' extreme (23 calls).",
     "Calls resting on a central bank delivering: 0 of 4 hit (EURJPY on the BoJ, USDCAD on the BoC, EURGBP on the BoE, AUDNZD on the RBA); each decision was priced or read dovish. Calls that rode data instead (Australian jobs, Canadian CPI) went 3 of 3. Do not trade the decision itself (7 calls).",
-    "Targets at 1.5 days' average range or less: 7 of 16 hit, and four more closed on the right side short of target; two days' range or more: 0 of 3. Keep targets at 1.2 to 1.5 ADR, never more (19 calls).",
-    "Stops about one ADR away: 2 of 3 stopped by one-day wicks that closed back; 1.5 ADR or more: 4 of 16 stopped, three by real reversals, and EURUSD by a morning spike just above Monday's high before it ran to target; none of last week's four, set beyond the week's extreme, came close. Keep stops at least 1.5 ADR away and clear of the week's last high or low (19 calls).",
-    "Franc calls follow the stock market, not their reasons: 1 of 4 hit; the franc won when stocks fell (EURCHF) and lost when they recovered (GBPCHF) or after betting against it into a sell-off (USDCHF, AUDCHF). At most one, LOW, and one theme, one call (4 calls).",
-    "Repeating last week's call: 0 of 3 hit, 2 stopped (USDCAD on oil, gold on yields), and EURGBP with a fresh reason only drifted. Do not repeat a call from the week before; a new pair on a theme that is still running is not a repeat (3 calls)."
+    "Repeating last week's call: 0 of 3 hit, 2 stopped (USDCAD on oil, gold on yields), and EURGBP with a fresh reason only drifted. Do not repeat a call from the week before; a new pair on a theme that is still running is not a repeat (3 calls).",
+    "Targets up to 1.5 days' range: 6 of 17 hit; 1.5 to 2: 2 of 4; over 2: 0 of 2. Distance matters less than location; keep targets at 1.2 to 1.6 days' range, never over 2 (23 calls)."
   ],
   "weeks": [
     {
@@ -166,24 +166,56 @@
           "pair": "AUDJPY", "symbol": "AUDJPY=X", "side": "SELL",
           "entry": 104.92, "target": 103.75, "stop": 106.55, "conviction": "LOW",
           "why": "Down 2.6% last week to the 20- and 60-day low: the weakest major against the one haven that is finally working, with Australian jobs collapsing and stocks in a rout. Risk: Asian market support funds spark a rebound, or a hot Australian CPI on Wednesday.",
-          "result": "", "note": ""
+          "result": "OPEN-", "note": "Fell to 104.43 on Wednesday, 0.7 yen short of target, then turned when Nvidia's reinstated chief steadied stocks and firm Australian business investment gave the Aussie its best day in a month on Friday; the high of 106.53 missed the stop by two pips and it closed at 106.07. I sold at the panic's peak: VIX fell from 36 to 24 and the yen's haven bid faded with it."
         },
         {
           "pair": "GBPAUD", "symbol": "GBPAUD=X", "side": "BUY",
           "entry": 1.9776, "target": 1.9920, "stop": 1.9580, "conviction": "LOW",
           "why": "At its 20- and 60-day high after rising five days running: the Aussie's slide on the jobs shock against a pound helped by October's UK retail beat. Risk: a hot Australian CPI on Wednesday revives RBA hike talk, or the rout drags the pound down with stocks.",
-          "result": "", "note": ""
+          "result": "HIT", "note": "Hit on Wednesday (high 1.9928) as the Aussie sank to an 11-month low; it gave back to 1.970 by Friday when the Aussie rebounded on business investment and the IMF's backing for the RBA's tightening bias."
         },
         {
           "pair": "USDZAR", "symbol": "USDZAR=X", "side": "BUY",
           "entry": 17.586, "target": 17.830, "stop": 17.300, "conviction": "LOW",
           "why": "The one dollar call: up 3.2% to the 20- and 60-day high, as the rand loses twice over from the gold crash and the flight from risk, while the dollar holds its 19-month high. Risk: a soft PCE on Wednesday or a gold bounce lifts the rand, and Thanksgiving's thin trading can whip it.",
-          "result": "", "note": ""
+          "result": "OPEN-", "note": "Rose to 17.72 on Wednesday as a sticky October PCE (core 3.3%) locked in a December Fed hike, but fell short of target; then gold bounced 4% off its 15-month low and the risk rebound took the rand back to 17.37. I bought at the climax of both the gold crash and the flight from risk, and both turned."
         },
         {
           "pair": "EURJPY", "symbol": "EURJPY=X", "side": "SELL",
           "entry": 173.90, "target": 172.70, "stop": 175.55, "conviction": "LOW",
           "why": "At the 20- and 60-day low: the yen's haven bid against a euro that UBS expects to keep falling, with no BoJ or ECB decision to lean on this time. Risk: a stock rebound saps the yen, or hot euro area PMIs revive ECB hike talk after German producer prices jumped 8.1%.",
+          "result": "OPEN-", "note": "Dipped to 173.29 on Tuesday, 0.6 yen short of target, then the yen gave up its haven bid as stocks recovered, with USDJPY back near 159.5, while hawkish ECB minutes steadied the euro; it closed at 174.48. I was wrong that the haven bid would last once stocks stopped falling."
+        }
+      ],
+      "review": "Panic eased: Nvidia reinstated Jensen Huang on Monday, S&P futures rebounded 5.4% and VIX fell from 36 to 24, though Nvidia's credit watch kept AI shares swinging. A sticky October PCE (core 3.3%) and an upward GDP revision put a December 9 Fed hike near 96% priced, yet the dollar went flat for the week as bonds rallied; gold bounced 4% off a 15-month low at $3,425, oil had its first up-week of November on the Gulf strikes, and the Aussie touched an 11-month low midweek before its best day in a month on Friday. One of four hit, GBPAUD on Wednesday; the other three were bets on the fear continuing (long the yen twice, long the dollar against the rand) and drifted the wrong way without being stopped. I chased the panic at its peak, and the stops at 1.5 to 1.8 days' range kept that from costing more."
+    },
+    {
+      "week": "2026-11-30",
+      "made": "2026-11-29",
+      "read": "Panic gave way to a bounce: Nvidia reinstated Jensen Huang, S&P futures rose 5.4% to 7,308 and VIX fell from 36 to 24, though the Nasdaq is still about 13% off its high, Nvidia is on credit watch and South Korea may double its stock rescue fund. A sticky October PCE (core 3.3%) has a December 9 Fed hike about 96% priced with the 10Y at 4.94%; the dollar went flat after four up-weeks, the euro lost a sixth week and S&P cut France's outlook to negative. The loonie was the firmest currency outside the havens, on oil's first up-week of November ($83) as Houthi missiles hit Saudi sites, and on Macklem's hawkish turn; gold bounced 4% to $3,669 from a 15-month low, and the Aussie touched an 11-month low before its best day in a month on Friday. Next week: US ISM (Tuesday and Thursday), Australian Q3 GDP (Wednesday), euro area flash inflation, Huang before the Senate (Thursday) and US payrolls (Friday, about 90k expected); the Fed and the BoC decide the week after. Lessons applied: every call LOW; no dollar pair in a payrolls week; no yen or franc, and no chasing fear, after both yen calls drifted; crosses only, none of last week's four repeated; no central-bank bet; targets about 1.3 days' range, stops at least 1.7 days' range away and beyond the last two days' highs. Bent knowingly: only EURCAD sits at its 20-day low, with GBPCAD and EURGBP 1.3 days' range off it and AUDCAD 1.8, which the record says hits less often; and three calls lean on the loonie, so a soft Canadian print or a drop in oil hurts three at once.",
+      "calls": [
+        {
+          "pair": "EURCAD", "symbol": "EURCAD=X", "side": "SELL",
+          "entry": 1.5575, "target": 1.5495, "stop": 1.5685, "conviction": "LOW",
+          "why": "At its 20-day low and just above the 60-day low of 1.5552: the euro lost a sixth week and S&P put France on negative outlook on Friday, while the loonie had the firmest week outside the havens on oil's first up-week, Macklem's hawkish turn and bets on a December 9 BoC hike. Risk: hot euro area flash inflation firms ECB hike bets, or oil slides if the Gulf calms.",
+          "result": "", "note": ""
+        },
+        {
+          "pair": "GBPCAD", "symbol": "GBPCAD=X", "side": "SELL",
+          "entry": 1.8662, "target": 1.8565, "stop": 1.8790, "conviction": "LOW",
+          "why": "The loonie's strength against a pound that only rose on the risk rebound, 1.3 days' range above the 20- and 60-day low of 1.8569. Risk: it is not at the extreme, which the record says hits less often, and it shares the loonie's risks with EURCAD and AUDCAD.",
+          "result": "", "note": ""
+        },
+        {
+          "pair": "EURGBP", "symbol": "EURGBP=X", "side": "SELL",
+          "entry": 0.8348, "target": 0.8318, "stop": 0.8395, "conviction": "LOW",
+          "why": "The euro's sixth losing week and France's outlook cut against a steadier pound, 1.3 days' range above the 20- and 60-day low of 0.8319. Risk: hot euro area flash inflation or hawkish ECB talk; and EURGBP has twice drifted my way without reaching target.",
+          "result": "", "note": ""
+        },
+        {
+          "pair": "AUDCAD", "symbol": "AUDCAD=X", "side": "SELL",
+          "entry": 0.9463, "target": 0.9385, "stop": 0.9565, "conviction": "LOW",
+          "why": "The weakest major against the firmest commodity currency: down 1% last week, with markets pricing RBA cuts after the jobs slump, 1.8 days' range above Wednesday's 20- and 60-day low of 0.9357. Risk: Australian GDP on Wednesday extends Friday's sharp Aussie rebound, and the call is furthest of the four from its extreme.",
           "result": "", "note": ""
         }
       ],
