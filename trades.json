@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-29T20:15:00+01:00",
+  "updated": "2026-12-06T20:07:01+01:00",
   "lessons": [
-    "Location is the edge: within half a day's range of the 20-day extreme in the call's direction, 7 of 14 hit (2 stopped); half to one day's range away, 1 of 4 (2 stopped); further, 0 of 5 (2 stopped). Prefer calls at the extreme, and say so when one is not (23 calls).",
-    "Yen and franc calls: 1 of 8 hit (yen 0 of 4, franc 1 of 4 with 3 stopped). The haven bid fades as soon as stocks steady, as last week when VIX fell from 36 to 24 and both yen calls drifted the wrong way. No yen or franc call, and do not chase a panic after its biggest week (8 calls).",
-    "Dollar pairs: 1 of 6 hit, 3 stopped, each stop in a Fed, payrolls or CPI week; USDZAR in a PCE week drifted. Crosses: 5 of 14, 2 stopped. Prefer crosses; at most one dollar pair, LOW, and none in a Fed, payrolls or CPI week (20 calls).",
-    "Conviction has not earned its name: HIGH 1 of 2, MEDIUM 0 of 6 (3 stopped), LOW 7 of 15. Keep every call LOW until the record earns more (23 calls).",
-    "Stops under 1.5 days' range: 2 of 7 stopped, by one-day wicks; 1.5 or more: 4 of 16 stopped, and last week's AUDJPY stop at 1.75 days' range survived by two pips. Keep stops at least 1.7 days' range away and beyond the last two days' extreme (23 calls).",
-    "Calls resting on a central bank delivering: 0 of 4 hit (EURJPY on the BoJ, USDCAD on the BoC, EURGBP on the BoE, AUDNZD on the RBA); each decision was priced or read dovish. Calls that rode data instead (Australian jobs, Canadian CPI) went 3 of 3. Do not trade the decision itself (7 calls).",
-    "Repeating last week's call: 0 of 3 hit, 2 stopped (USDCAD on oil, gold on yields), and EURGBP with a fresh reason only drifted. Do not repeat a call from the week before; a new pair on a theme that is still running is not a repeat (3 calls).",
-    "Targets up to 1.5 days' range: 6 of 17 hit; 1.5 to 2: 2 of 4; over 2: 0 of 2. Distance matters less than location; keep targets at 1.2 to 1.6 days' range, never over 2 (23 calls)."
+    "Location is the edge: within half a day's range of the 20-day extreme in the call's direction, 8 of 15 hit (2 stopped); half to one day's range away, 1 of 4 (2 stopped); further, 2 of 8 (2 stopped), the two hits last week's loonie calls riding a running theme. Prefer calls at the extreme, and say so when one is not (27 calls).",
+    "Dollar pairs: 1 of 6 hit, 3 stopped, each stop in a Fed, payrolls or CPI week; USDZAR in a PCE week drifted. Crosses: 8 of 18, 2 stopped, and last week's four crosses in a payrolls week went 3 of 4. Prefer crosses; at most one dollar pair, LOW, and none in a Fed, payrolls or CPI week (24 calls).",
+    "Conviction has not earned its name: HIGH 1 of 2, MEDIUM 0 of 6 (3 stopped), LOW 10 of 19 (3 stopped). Keep every call LOW until the record earns more (27 calls).",
+    "Yen and franc calls: 1 of 8 hit (yen 0 of 4, franc 1 of 4 with 3 stopped). The haven bid fades as soon as stocks steady, as when VIX fell from 36 to 24 and both yen calls drifted the wrong way. No yen or franc call, and do not chase a panic after its biggest week (8 calls).",
+    "Stops under 1.5 days' range: 2 of 7 stopped, by one-day wicks; 1.5 or more: 4 of 20 stopped, and none of the last eight, set at 1.5 to 1.8 days' range and beyond the last two days' extreme. Keep stops at least 1.7 days' range away and beyond the last two days' extreme (27 calls).",
+    "Calls resting on a central bank delivering: 0 of 4 hit (EURJPY on the BoJ, USDCAD on the BoC, EURGBP on the BoE, AUDNZD on the RBA); each decision was priced or read dovish. Calls that rode data instead went 6 of 7 (Australian jobs, Canadian CPI, and last week's three loonie calls on Canadian jobs; EURGBP on euro data drifted). Do not trade the decision itself (11 calls).",
+    "Targets up to 1.5 days' range: 9 of 21 hit; 1.5 to 2: 2 of 4; over 2: 0 of 2. Distance matters less than location; keep targets at 1.2 to 1.6 days' range, never over 2 (27 calls).",
+    "Repeating last week's call: 0 of 3 hit, 2 stopped (USDCAD on oil, gold on yields), and EURGBP has drifted my way three times without reaching target. Do not repeat a call from the week before; a new pair on a theme that is still running is not a repeat (5 calls)."
   ],
   "weeks": [
     {
@@ -198,24 +198,56 @@
           "pair": "EURCAD", "symbol": "EURCAD=X", "side": "SELL",
           "entry": 1.5575, "target": 1.5495, "stop": 1.5685, "conviction": "LOW",
           "why": "At its 20-day low and just above the 60-day low of 1.5552: the euro lost a sixth week and S&P put France on negative outlook on Friday, while the loonie had the firmest week outside the havens on oil's first up-week, Macklem's hawkish turn and bets on a December 9 BoC hike. Risk: hot euro area flash inflation firms ECB hike bets, or oil slides if the Gulf calms.",
-          "result": "", "note": ""
+          "result": "HIT", "note": "Hit on Tuesday (low 1.5476) as the euro sank to a 20-month low against the dollar on a soft November flash inflation print (3.7%) and euro area unemployment rising to 6.6%, while firm Canadian jobs data kept a December 9 BoC hike in play; it ended the week near 1.541, at the 20-day low."
         },
         {
           "pair": "GBPCAD", "symbol": "GBPCAD=X", "side": "SELL",
           "entry": 1.8662, "target": 1.8565, "stop": 1.8790, "conviction": "LOW",
           "why": "The loonie's strength against a pound that only rose on the risk rebound, 1.3 days' range above the 20- and 60-day low of 1.8569. Risk: it is not at the extreme, which the record says hits less often, and it shares the loonie's risks with EURCAD and AUDCAD.",
-          "result": "", "note": ""
+          "result": "HIT", "note": "Hit on Tuesday (low 1.8546) as the pound slid to its lowest against the dollar since April 2025 and the loonie held firm; it kept falling to 1.848 by Friday."
         },
         {
           "pair": "EURGBP", "symbol": "EURGBP=X", "side": "SELL",
           "entry": 0.8348, "target": 0.8318, "stop": 0.8395, "conviction": "LOW",
           "why": "The euro's sixth losing week and France's outlook cut against a steadier pound, 1.3 days' range above the 20- and 60-day low of 0.8319. Risk: hot euro area flash inflation or hawkish ECB talk; and EURGBP has twice drifted my way without reaching target.",
-          "result": "", "note": ""
+          "result": "OPEN+", "note": "Slipped to 0.8328 on Wednesday, ten pips short of target, and ended at 0.8337, a little below entry: the euro and the pound fell against the dollar together, so the cross barely moved. A third EURGBP call that drifted my way without reaching target; the pair has too little range for a weekly call."
         },
         {
           "pair": "AUDCAD", "symbol": "AUDCAD=X", "side": "SELL",
           "entry": 0.9463, "target": 0.9385, "stop": 0.9565, "conviction": "LOW",
           "why": "The weakest major against the firmest commodity currency: down 1% last week, with markets pricing RBA cuts after the jobs slump, 1.8 days' range above Wednesday's 20- and 60-day low of 0.9357. Risk: Australian GDP on Wednesday extends Friday's sharp Aussie rebound, and the call is furthest of the four from its extreme.",
+          "result": "HIT", "note": "Hit on Friday (low 0.9351) after Australian Q3 GDP missed (0.3% against 0.5%) and talk of an extended RBA hold, while Canadian jobs data firmed BoC hike bets; the call furthest from its extreme still worked because the loonie theme kept running."
+        }
+      ],
+      "review": "The dollar won a sixth straight week and touched a 21-month high, taking the pound to its lowest since April 2025 and EURUSD to a 20-month low, until Friday's shock: US payrolls fell by 6,000 against about 90k expected, with 78k of downward revisions, and the 10Y slipped back to about 5.0%. Stocks went flat after the prior week's rebound and VIX eased to 22, but Bitcoin crashed about 24% to $45k; gold rose 3% to $3,783 and oil slid on supply forecasts and Iran's offer of talks. Three of four hit, all three on the loonie, which was the firmest major on Canadian jobs data and bets on a BoC hike; EURGBP drifted the right way without reaching target, as both legs fell against the dollar together. Crosses only in a payrolls week, every call LOW, and stops at 1.7 days' range or more: nothing was stopped."
+    },
+    {
+      "week": "2026-12-07",
+      "made": "2026-12-06",
+      "read": "The dollar's six-week run met a shock on Friday: US payrolls fell by 6,000 against about 90k expected, after the DXY touched a 21-month high near 105, the pound its lowest since April 2025 and EURUSD a 20-month low at 1.079; the 10Y eased to 5.02% and USDJPY sits at 160.7 in intervention territory after a Bessent-Katayama call, with Kyodo reporting the BoJ will hike to 1.5% this month. Stocks were flat (S&P futures 7,305, VIX 21.7) but Bitcoin lost about 24% and fell to $41k on Saturday; gold rose 3% to $3,783; oil slid to $83 on supply forecasts and Iran's offer of talks, though a Houthi drone hit Riyadh's Faisaliah Tower this weekend. The loonie was the firmest major again on Canadian jobs; the kiwi was the weakest after the franc, down 1.5%, with the euro and Scandinavian currencies soft. A crowded week: RBA on Tuesday (hold at 4.85% about 97% priced), RBNZ, BoC and the Fed on Wednesday (25bp hikes expected to 3.00%, 2.75% and 4.00-4.25%), SNB on Thursday (hold), US CPI on Thursday and UK GDP. Lessons applied: every call LOW; no dollar pair in a Fed and CPI week; no yen or franc; crosses only, none of last week's four repeated (the loonie theme carries on in NZDCAD, a new pair); no call rests on a decision, and every call is within one day's range of its 20-day extreme in its direction; targets 1.3 days' range, stops 1.75 to 1.9 days' range and beyond the last two days' extreme. Bent knowingly: with five central banks deciding, NZDCAD and GBPNZD are held through the RBNZ (and NZDCAD the BoC too), so a hawkish RBNZ hurts both; and EURNOK and EURSEK are both long the euro against the Scandinavians, so a risk rally would hurt both.",
+      "calls": [
+        {
+          "pair": "NZDCAD", "symbol": "NZDCAD=X", "side": "SELL",
+          "entry": 0.7655, "target": 0.7595, "stop": 0.7740, "conviction": "LOW",
+          "why": "The weakest major against the firmest, 0.3 days' range above the 20- and 60-day low after a 1.6% fall: the loonie theme that carried three of last week's calls, in a new pair, on Canadian jobs rather than on any decision. Risk: both central banks decide on Wednesday, so a hawkish RBNZ hike or a cautious BoC could turn it sharply.",
+          "result": "", "note": ""
+        },
+        {
+          "pair": "GBPNZD", "symbol": "GBPNZD=X", "side": "BUY",
+          "entry": 2.4137, "target": 2.4275, "stop": 2.3940, "conviction": "LOW",
+          "why": "At the 20-day high and a whisker under the 60-day high: the pound held up best of the Europeans while the kiwi slid on risk-off and Bitcoin's crash. Risk: an RBNZ hike with a hawkish path on Wednesday, or weak UK GDP on Thursday.",
+          "result": "", "note": ""
+        },
+        {
+          "pair": "EURNOK", "symbol": "EURNOK=X", "side": "BUY",
+          "entry": 10.739, "target": 10.835, "stop": 10.610, "conviction": "LOW",
+          "why": "0.9 days' range under the 20-day high: the krone loses on oil sliding to $83 on supply forecasts and Iran's talk of dialogue, and on soft risk appetite, with no Norges Bank decision this week. Risk: a Gulf flare-up (the weekend's Riyadh strike) lifts oil, and the euro is weak in its own right at a 20-month low against the dollar.",
+          "result": "", "note": ""
+        },
+        {
+          "pair": "EURSEK", "symbol": "EURSEK=X", "side": "BUY",
+          "entry": 11.229, "target": 11.295, "stop": 11.140, "conviction": "LOW",
+          "why": "0.8 days' range under the 20-day high: the krona, the most risk-sensitive of the Europeans, weakens with tech fatigue and the crypto rout. Risk: a calm Fed and CPI spark a risk rally, and it shares its euro leg with EURNOK.",
           "result": "", "note": ""
         }
       ],
