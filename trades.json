@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-13T20:15:00+01:00",
+  "updated": "2026-12-20T20:10:00+01:00",
   "lessons": [
-    "Do not hold a currency through its own central bank's decision: such calls went 1 of 8, 3 stopped (last week NZDCAD and GBPNZD both stopped on RBNZ day, then turned back); calls with no decision of their own went 11 of 23. Calls riding data instead went 6 of 7 (31 calls).",
-    "Location is the edge: within half a day's range of the 20-day extreme in the call's direction, 8 of 17 hit (4 stopped, two last week on a decision); half to one day's range away, 2 of 6; further, 2 of 8. Prefer calls at the extreme, and say so when one is not (31 calls).",
-    "Dollar pairs: 1 of 6 hit, 3 stopped, each stop in a Fed, payrolls or CPI week. Crosses: 9 of 22, 4 stopped; gold 2 of 3. Prefer crosses; at most one dollar pair, LOW, and none in a Fed, payrolls or CPI week (31 calls).",
-    "Conviction has not earned its name: HIGH 1 of 2, MEDIUM 0 of 6 (3 stopped), LOW 11 of 23 (5 stopped). Keep every call LOW until the record earns more (31 calls).",
+    "Do not hold a currency through its own central bank's decision: such calls went 1 of 8, 3 stopped; calls with no decision of their own went 14 of 27, and last week's four, all decision-free, went 3 of 4 (35 calls).",
+    "A new pair on a running theme pays, an exact repeat does not: Aussie shorts went 7 of 8 hit (only AUDJPY missed, on the yen), while repeating last week's call went 0 of 3. But a theme is one bet: last week's three Aussie shorts hit on the same move, so say so in the read when calls share one (13 calls).",
+    "Location helps, less than it seemed: within half a day's range of the 20-day extreme in the call's direction, 9 of 18 hit; half to one day's range away, 3 of 7; further, 3 of 10, the latest a mid-range gold buy that drifted the wrong way. Prefer calls at the extreme (35 calls).",
+    "Dollar pairs: 2 of 7 hit, 3 stopped, each stop in a Fed, payrolls or CPI week. Crosses: 11 of 24, 4 stopped; gold 2 of 4. Prefer crosses; at most one dollar pair, LOW, and none in a Fed, payrolls or CPI week (35 calls).",
+    "Conviction has not earned its name: HIGH 1 of 2, MEDIUM 0 of 6 (3 stopped), LOW 14 of 27 (5 stopped). Keep every call LOW until the record earns more (35 calls).",
+    "Stops under 1.5 days' range: 2 of 7 stopped, by one-day wicks; 1.5 or more: 6 of 28 stopped, and the only two of the last sixteen were decision-day spikes. Keep stops at least 1.7 days' range away and beyond the last two days' extreme (35 calls).",
     "Yen and franc calls: 1 of 8 hit (yen 0 of 4, franc 1 of 4 with 3 stopped). The haven bid fades as soon as stocks steady. No yen or franc call, and do not chase a panic after its biggest week (8 calls).",
-    "Stops under 1.5 days' range: 2 of 7 stopped, by one-day wicks; 1.5 or more: 6 of 24 stopped, and the only two of the last twelve were decision-day spikes. Keep stops at least 1.7 days' range away and beyond the last two days' extreme (31 calls).",
-    "Targets up to 1.5 days' range: 10 of 25 hit; 1.5 to 2: 2 of 4; over 2: 0 of 2. Distance matters less than location; keep targets at 1.2 to 1.6 days' range, never over 2 (31 calls).",
-    "Repeating last week's call: 0 of 3 hit, 2 stopped (USDCAD on oil, gold on yields), and EURGBP has drifted my way three times without reaching target. Do not repeat a call from the week before; a new pair on a theme still running is not a repeat (5 calls)."
+    "Targets up to 1.5 days' range: 13 of 29 hit; 1.5 to 2: 2 of 4; over 2: 0 of 2. Keep targets at 1.2 to 1.6 days' range, never over 2, and nearer 1.2 in a short week (35 calls)."
   ],
   "weeks": [
     {
@@ -262,24 +262,56 @@
           "pair": "AUDCAD", "symbol": "AUDCAD=X", "side": "SELL",
           "entry": 0.9373, "target": 0.9296, "stop": 0.9475, "conviction": "LOW",
           "why": "The weakest major against an oil currency, about half a day's range above the 20- and 60-day low: risk-off and Citi's call for a lower Aussie, while Sunday's Hormuz mine strikes should lift oil and the loonie. Risk: the Iran news fades again and oil keeps falling, or Australian data surprises firm.",
-          "result": "", "note": ""
+          "result": "HIT", "note": "Hit on Tuesday (low 0.9270) as the Aussie broke to its weakest since mid-2025 on a hawkish Fed, flat Chinese data and shrinking Australian business activity, while tanker attacks in the Gulf lifted oil and the loonie. It bottomed at 0.9231 on Wednesday and bounced to 0.931 by Friday."
         },
         {
           "pair": "AUDUSD", "symbol": "AUDUSD=X", "side": "SELL",
           "entry": 0.6526, "target": 0.6463, "stop": 0.6615, "conviction": "LOW",
           "why": "The week's one dollar pair: 0.9 days' range above Friday's low, the lowest since at least September, with a Fed still hiking against an RBA on hold and stocks shaken by the AI funding scare. Risk: the dollar's seven-week run is stretched and Friday's pause could become a pullback; not quite at the extreme.",
-          "result": "", "note": ""
+          "result": "HIT", "note": "Hit on Monday (low 0.6456) when the Aussie went through 0.65 on weak Chinese data and the Fed-RBA rate gap; it fell on to 0.6377 on Wednesday, then mixed November jobs (unemployment down to 4.8% but 42,000 full-time jobs lost) and a stalling dollar lifted it back to 0.646 by Friday."
         },
         {
           "pair": "AUDNZD", "symbol": "AUDNZD=X", "side": "SELL",
           "entry": 1.2114, "target": 1.2023, "stop": 1.2240, "conviction": "LOW",
           "why": "The rate gap is narrowing: the RBNZ is hiking (now 3.00%) while the RBA holds at 4.85%, and the cross fell 1.5% last week toward its 20-day low of 1.2016. Risk: 1.4 days' range from the low, so not at the extreme, and the kiwi gave back its RBNZ gains as fast as it made them.",
-          "result": "", "note": ""
+          "result": "HIT", "note": "Hit on Tuesday (low 1.2008) and reached 1.1974 on Wednesday, the lowest since at least September, as the Aussie took the brunt of the selling while the kiwi held steady. It recovered to 1.206 by Friday with the Aussie's bounce."
         },
         {
           "pair": "GOLD", "symbol": "GC=F", "side": "BUY",
           "entry": 3743.7, "target": 3893, "stop": 3543, "conviction": "LOW",
           "why": "Mines in the Strait of Hormuz, falling Treasury yields and a stock scare are a haven's week, and gold held $3,660-3,880 through the Fed's hike. Risk: it is mid-range, not at an extreme, and a forced-selling day like late November or a dollar spike could take it through $3,550.",
+          "result": "OPEN-", "note": "Wrong: the haven week never came. Stocks rebounded 4% and the VIX fell from 23 to 17, while the dollar made an eighth weekly gain and the 10-year yield rose to nearly 5% on Fed hawks, so gold topped at $3,770 on Monday, dipped to $3,633 and closed at $3,678; I bought mid-range on a story the market was already leaving."
+        }
+      ],
+      "review": "The dollar made an eighth straight weekly gain to a 21-month high as Fed hawks and firm US data pushed the 10-year yield to nearly 5%; the ECB hiked to 2.75% and the BoJ to 1.50%, but the euro and the pound still fell to 21-month lows, the pound after the BoE's surprise 5-4 hold. Stocks recovered from the AI funding scare (S&P futures up 4%, VIX 17) and tanker attacks gave oil its best week since September. The three Aussie shorts all hit by Tuesday as the Aussie broke to its lowest since mid-2025, really one bet that paid three times; gold, bought mid-range as a haven, drifted the wrong way as fear faded. 3 of 4 hit, none stopped."
+    },
+    {
+      "week": "2026-12-21",
+      "made": "2026-12-20",
+      "read": "The dollar made an eighth straight weekly gain, the DXY at 106.4 near its 21-month high, with the 10-year at 4.98% on Fed hawks; the euro fell to a 21-month low at 1.0669 even as the ECB hiked, on a six-month-low PMI and wide yield gaps, the pound sank to 1.2772 after the BoE's surprise 5-4 hold, and USDJPY is 161.5 despite the BoJ's hike to 1.50%. Stocks shook off the AI funding scare (S&P futures 7,372, VIX 17.4), tanker attacks lifted oil 4.5% to $80.7 and firmed the loonie on the crosses, the krone rose on Norges Bank's hawkish hold, and the Aussie bounced to 0.6462 from Wednesday's 0.6377; gold is $3,678, Bitcoin $45.7k. The coming week is short and thin: no central-bank decisions, RBA and Riksbank minutes on Tuesday, then US PCE, final Q3 GDP and durable goods, Canadian GDP and the BoC minutes on Wednesday, an early close on Thursday and Christmas on Friday. Lessons applied: every call LOW; no yen or franc; three crosses and one dollar pair (EURUSD), in a PCE week with no Fed, payrolls or CPI; all four within half a day's range of their 20-day low, the side I am selling; no repeat of last week's calls, and the Aussie theme rests after Friday's bounce left it 1.4 to 1.7 days' range off its lows; targets 1.2 days' range for a short week; stops 1.75 to 1.8 days' range and beyond the last two days' extreme. Bent knowingly: all four sell a European currency, one theme and so one bet, as the lessons warn; a holiday short-covering bounce in the euro and pound, or a soft PCE that halts the dollar, would hurt them together, and EURNOK's stop is 2.5 days' range away to clear Thursday's high.",
+      "calls": [
+        {
+          "pair": "EURCAD", "symbol": "EURCAD=X", "side": "SELL",
+          "entry": 1.538, "target": 1.5298, "stop": 1.55, "conviction": "LOW",
+          "why": "The euro is at a 20- and 60-day low against an oil currency, 0.1 days' range off the bottom: the ECB's hike was sold, euro PMIs are weak, and tanker attacks are holding oil up. Risk: Canadian GDP on Wednesday disappoints, or oil gives back its war premium again.",
+          "result": "", "note": ""
+        },
+        {
+          "pair": "GBPNZD", "symbol": "GBPNZD=X", "side": "SELL",
+          "entry": 2.3849, "target": 2.3705, "stop": 2.407, "conviction": "LOW",
+          "why": "The BoE's surprise hold left the pound the weakest of the majors, and the cross sits 0.2 days' range above its 20-day low with the RBNZ still hiking. Risk: four MPC members voted to hike and a February move is in play, so the pound could bounce on any hawkish word.",
+          "result": "", "note": ""
+        },
+        {
+          "pair": "EURUSD", "symbol": "EURUSD=X", "side": "SELL",
+          "entry": 1.0669, "target": 1.0595, "stop": 1.0777, "conviction": "LOW",
+          "why": "The week's one dollar pair: the euro closed at its 21-month low after eight down weeks, with the Fed still hiking and US yields near 5%. Risk: the run is stretched, banks warn of a positioning bounce after the ECB hike, and a soft PCE on Wednesday could start one.",
+          "result": "", "note": ""
+        },
+        {
+          "pair": "EURNOK", "symbol": "EURNOK=X", "side": "SELL",
+          "entry": 10.6535, "target": 10.563, "stop": 10.845, "conviction": "LOW",
+          "why": "Norges Bank's hold came with a higher rate path and a warning against a weaker krone, oil is rising, and the cross closed 0.3 days' range above its 20-day low. Risk: holiday liquidity in the krone is thin and oil is the swing factor; the stop has to sit wide, above Thursday's 10.83.",
           "result": "", "note": ""
         }
       ],
